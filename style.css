@@ -1,0 +1,62 @@
+:root{--preto:#000;--cinza:rgba(0,0,0,.55);--linha:rgba(0,0,0,.1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--preto);font-family:"Inter",Arial,sans-serif;font-size:16px}
+a{color:inherit}
+.cabecalho{width:min(100%,1280px);height:162px;margin:auto;padding:24px 64px;display:flex;align-items:center;justify-content:space-between}
+.marca{font-size:56px;line-height:1.1;font-weight:900;letter-spacing:-1.68px;text-decoration:none}
+.menu{display:flex;gap:40px;font-weight:500}
+.menu a{text-underline-offset:3px}
+.destaques{width:min(100%,1280px);margin:auto}
+.destaque{min-height:592px;padding:120px 64px 40px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.destaque--invertido{padding-top:40px;padding-bottom:120px}
+.destaque__texto{display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.destaque__texto h1,.destaque__texto h2{margin:0;font-size:36px;line-height:1.2;letter-spacing:-.72px}
+.destaque__texto p{margin:0;color:var(--cinza);font-size:18px;line-height:1.45;letter-spacing:-.09px}
+.destaque__imagem{width:100%;height:432px;object-fit:cover;border-radius:16px}
+.botao{margin-top:24px;min-width:162px;padding:12px 16px;border-radius:12px;background:#000;color:#fff;font-size:18px;line-height:1.45;text-align:center;text-decoration:none}
+.botao:hover,.botao:focus-visible{background:#333}
+.cabecalho--artigo{border-bottom:1px solid #777}
+.artigo{width:min(calc(100% - 48px),934px);margin:0 auto;padding:45px 0 305px}
+.artigo>h1{margin:0 0 70px;text-align:center;font-size:32px;line-height:1.45;font-weight:800}
+.artigo section{margin:0 0 30px}
+.artigo h2{margin:0 0 22px;font-size:20px;line-height:1.45}
+.artigo p{margin:0;font-size:16px;line-height:1.45;letter-spacing:-.08px}
+.artigo__duas-colunas{margin:0 0 30px!important;display:grid;grid-template-columns:392px 494px;gap:48px;align-items:center}
+.artigo__duas-colunas img{width:494px;height:329px;object-fit:cover;border-radius:16px}
+.artigo__duas-colunas--imagem-primeiro{grid-template-columns:494px 392px}
+.rodape{width:min(calc(100% - 128px),1152px);margin:auto;padding:80px 0 120px;border-top:1px solid var(--linha);display:grid;grid-template-columns:1fr 470px;gap:120px}
+.rodape__empresa h2{margin:0 0 8px;font-size:24px;line-height:1.45}
+.rodape__empresa p{margin:0;color:var(--cinza);line-height:1.45}
+.redes{display:flex;gap:24px;margin-top:56px}
+.redes a,.redes img,.redes span{display:grid;width:24px;height:24px;place-items:center}
+.redes a{color:#8c8c8c;text-decoration:none}
+.redes span{font-size:21px;font-weight:600;line-height:1}
+.redes a:nth-child(2) span{font-size:15px;border:2px solid currentColor;border-radius:2px}
+.rodape__links{display:grid;grid-template-columns:repeat(3,130px);gap:40px}
+.rodape__links h3{margin:0 0 16px;font-size:16px;line-height:1.45}
+.rodape__links a{display:block;margin:0 0 8px;color:var(--cinza);line-height:1.45;text-underline-offset:3px}
+@media(max-width:700px){
+  .cabecalho{height:131px;padding:24px;display:block}
+  .marca{font-size:40px;letter-spacing:-.8px}
+  .menu{gap:24px;margin-top:16px}
+  .destaque{min-height:626px;padding:80px 24px 32px;display:flex;flex-direction:column;gap:32px;align-items:stretch}
+  .destaque--invertido{padding-top:32px;padding-bottom:80px}
+  .destaque__texto{order:2;gap:16px}
+  .destaque__imagem{order:1;height:243px}
+  .destaque__texto h1,.destaque__texto h2{font-size:24px;letter-spacing:-.48px}
+  .botao{width:100%;margin-top:24px;font-size:16px}
+  .cabecalho--artigo{border-bottom:1px solid #777}
+  .artigo{width:auto;margin:0 23px;padding:80px 0 37px}
+  .artigo>h1{text-align:left;margin-bottom:60px;font-size:24px;line-height:1.2}
+  .artigo section{margin-bottom:45px}
+  .artigo h2{font-size:20px}
+  .artigo p{line-height:1.45}
+  .artigo__duas-colunas,.artigo__duas-colunas--imagem-primeiro{display:flex;flex-direction:column;grid-template-columns:none;gap:46px;align-items:stretch}
+  .artigo__duas-colunas img{width:100%;height:208px;order:1}
+  .artigo__duas-colunas div{order:2}
+  .rodape{width:calc(100% - 48px);padding:64px 0;display:block}
+  .rodape__empresa h2{font-size:18px}
+  .redes{gap:16px;margin-top:32px}
+  .rodape__links{display:flex;flex-direction:column;gap:40px;margin-top:64px}
+}
